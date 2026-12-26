@@ -194,7 +194,7 @@ with st.sidebar:
     st.caption("Pencarian peraturan pendidikan tinggi")
     model = st.selectbox(
         "Model generator",
-        ["llama-3.3-70b-versatile", "openai/gpt-oss-20b"],
+        ["openai/gpt-oss-120b", "openai/gpt-oss-20b"],
         index=0,
     )
     top_k = st.slider("Jumlah sumber yang diambil", 3, 8, 5)
